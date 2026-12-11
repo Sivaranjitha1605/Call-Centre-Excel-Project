@@ -26,3 +26,7 @@ Call centre dataset containing 1000 records.
 
 ## Project Outcome
 Created an interactive Excel dashboard to visualize call centre performance and support data-driven decisions.
+
+## Dashboard Preview
+
+![Excel Dashboard](Screenshot%202026-12-11%20160441.png)
