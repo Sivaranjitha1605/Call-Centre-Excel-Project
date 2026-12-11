@@ -31,4 +31,4 @@ Created an interactive Excel dashboard to visualize call centre performance and 
 
 ## Dashboard Preview
 
-![Excel Dashboard](excel%20dashboard.png)
+![Excel Dashboard](Excel_Dashboard.png)
